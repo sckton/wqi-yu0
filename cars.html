@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>التوأم الرقمي للسيارات</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#d7b899;
+    text-align:center;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    color:#5c4033;
+    margin-bottom:10px;
+}
+
+p{
+    color:#4e342e;
+    font-size:18px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+.car{
+    width:220px;
+    background:#fff8f0;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 0 10px gray;
+    transition:0.5s;
+    cursor:pointer;
+}
+
+.car:hover{
+    transform:scale(1.05);
+}
+
+.car img{
+    width:100%;
+    height:140px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+h2{
+    color:#8b5e3c;
+    margin-top:10px;
+}
+
+h3{
+    color:#5d4037;
+}
+
+.info{
+    margin-top:10px;
+    display:none;
+    color:#333;
+    font-size:15px;
+    background:#f5e6d3;
+    padding:10px;
+    border-radius:10px;
+}
+
+.move{
+    animation:moveCar 1s infinite alternate;
+}
+
+@keyframes moveCar{
+
+from{
+transform:translateX(0);
+}
+
+to{
+transform:translateX(15px);
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>التوأم الرقمي للسيارات </h1>
+
+<p>
+التوأم الرقمي هو نسخة رقمية ذكية تساعد في متابعة حالة السيارة وأدائها مباشرة.
+</p>
+
+<div class="container">
+
+<!-- كامري -->
+
+<div class="car" onclick="showInfo(this)">
+
+<img src="https://www.dubicars.com/images/d4d15c/w_1300x760/legend-motors-fzco/23c169ed-4963-4f96-bc6f-503e3a379c91.jpg">
+
+<h2>التوأم الرقمي</h2>
+
+<h3>كامري 2025</h3>
+
+<div class="info">
+
+التوأم الرقمي نشط <br><br>
+
+السرعة: 200 كم <br> 
+الوقود: 91  <br> 
+حجم المحرك:2500 <br>
+القدره الحصانيه:201 <br> 
+السعر:105.340ألف الى 149.500 ألف <br>
+ </div>
+
+</div>
+
+
+<!-- لاند كروزر -->
+
+<div class="car" onclick="showInfo(this)">
+
+<img src="https\Users\farah\Downloads\webp_listing_main_03.avif">
+
+<h2>التوأم الرقمي</h2>
+
+<h3>لاند كروزر</h3>
+
+<div class="info">
+
+التوأم الرقمي نشط <br><br>
+
+السرعة 200 كم<br>
+الوقود: 95% ⛽ <br>
+حجم المحرك:4000 
+القدره الحصانيه:271 <br> 
+السعر:من 252ألف الى 420ألف <br>
+</div>
+
+</div>
+
+
+<!-- كورولا -->
+
+<div class="car" onclick="showInfo(this)">
+
+<img src="https://www.dubicars.com/images/671463/w_1300x760/xtreme-auto/2968372c-859e-44c0-8e2d-36615c1a41f6.jpeg">
+
+<h2>التوأم الرقمي</h2>
+
+<h3>كورولا</h3>
+
+<div class="info">
+
+التوأم الرقمي نشط <br><br>
+
+السرعة:180 كم <br>
+الوقود: 91% ⛽ <br>
+حجم المحرك:1800 <br>
+القدره الحصانيه:121 <br> 
+السعر:من 92ألف الى 100ألف <br>
+</div>
+
+</div>
+
+
+<!-- كراون -->
+
+<div class="car" onclick="showInfo(this)">
+
+<img src="https://www.dubicars.com/images/f3ea6b/w_1300x760/mohamed-hakim-motors/7f79a73f-1f79-474d-8a60-4b1097f82cf9.jpeg">
+
+<h2>التوأم الرقمي</h2>
+
+<h3>كراون</h3>
+
+<div class="info">
+التوأم الرقمي نشط <br><br>
+
+السرعة: 200 كم <br>
+الوقود: 91% ⛽ <br>
+ حجم المحرك: HY 2500 <br>  
+القدره الحصانيه:218 <br>    
+السعر:من بين 170ألف و 211ألف <br>                                     
+</div>
+
+</div>
+
+
+<!-- فورد -->
+
+<div class="car" onclick="showInfo(this)">
+
+<img src="https://www.sayartii.com/uploads/cars/17592322745208/7a542917ca85d644242c00dbed8cab0b1c58a5bc.jpg">
+
+<h2>التوأم الرقمي</h2>
+
+<h3>فورد</h3>
+
+<div class="info">
+التوأم الرقمي نشط <br><br>
+
+السرعة: 180 كم <br>
+الوقود: 95% ⛽ <br>
+حجم المحرك:4600 <br> 
+القدره الحصانيه: 224 <br> 
+السعر: تقريبا من بين 15ألف و 35ألف <br>
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function showInfo(car){
+
+let info = car.querySelector(".info");
+
+if(info.style.display == "block"){
+
+info.style.display = "none";
+
+car.classList.remove("move");
+
+}
+
+else{
+
+info.style.display = "block";
+
+car.classList.add("move");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
